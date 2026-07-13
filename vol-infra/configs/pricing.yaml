@@ -1,0 +1,17 @@
+# Pricing / solver configuration (p-1.0.0)
+iv_solver:
+  method: brentq_bracketed
+  lower_vol: 0.0001
+  upper_vol: 5.0
+  price_tolerance: 1.0e-8
+  max_iterations: 100
+american_pricer:
+  method: crr_binomial
+  steps: 400
+  fd_spot_bump_rel: 1.0e-3
+  fd_vol_bump_abs: 1.0e-3
+  fd_time_bump_days: 1
+conventions:
+  day_count: ACT/365F
+  vega_unit: per_unit_vol      # divide by 100 for per vol point
+  theta_unit: per_year_fraction

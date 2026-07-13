@@ -1,0 +1,8 @@
+# Monitored universe (u-1.0.0)
+underlyings:
+  - symbol: SYN
+    sec_type: STK
+    exchange: SMART
+    currency: USD
+maturity_window_days: [20, 400]
+strike_band_pct: [0.70, 1.30]

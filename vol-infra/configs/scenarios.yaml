@@ -1,0 +1,11 @@
+# Versioned scenario grid (scn-1.0.0) — spot_shift_pct / vol_shift_abs / time_roll_days
+scenarios:
+  - {id: spot_dn_10,  spot: -0.10, vol:  0.00, roll: 0}
+  - {id: spot_dn_05,  spot: -0.05, vol:  0.00, roll: 0}
+  - {id: spot_up_05,  spot:  0.05, vol:  0.00, roll: 0}
+  - {id: spot_up_10,  spot:  0.10, vol:  0.00, roll: 0}
+  - {id: vol_up_05,   spot:  0.00, vol:  0.05, roll: 0}
+  - {id: vol_dn_05,   spot:  0.00, vol: -0.05, roll: 0}
+  - {id: crash_combo, spot: -0.10, vol:  0.10, roll: 0}
+  - {id: melt_up,     spot:  0.10, vol: -0.05, roll: 0}
+  - {id: time_roll_5d, spot: 0.00, vol:  0.00, roll: 5}

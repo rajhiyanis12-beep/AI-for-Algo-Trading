@@ -1,0 +1,15 @@
+# Quality-control thresholds — versioned economic inputs (qc-1.0.0)
+quote_filters:
+  max_spread_pct: 0.25
+  min_open_interest: 10
+  require_positive_bid: true
+forward_engine:
+  strike_band_log_moneyness: 0.15
+  min_candidate_count: 2
+  outlier_method: mad
+  max_robust_zscore: 3.5
+validation:
+  min_chain_coverage: 0.60
+  min_solver_convergence: 0.97
+  max_fit_rmse: 0.02
+  min_forward_confidence: 0.2
