@@ -1,7 +1,7 @@
 # vol-infra — Volatility Infrastructure Platform
 
 **Retake project — AI for Algorithmic Trading**
-**Group: Rajhi Yanis · Salmon Pierre · Meret Enzo · Gilhodes Nicolas**
+**Author: Yanis Rajhi**
 
 Python implementation of the sixteen-step industrial roadmap ("Industrial Roadmap for a Volatility Infrastructure Platform", v4.0). The platform is deliberately *strategy-agnostic*: it covers market-data capture, forward reconstruction, implied-volatility inversion, surface calibration, pricing, Greeks, scenario risk, QC and orchestration — with no alpha logic whatsoever.
 
@@ -80,13 +80,6 @@ The demo generates a deterministic synthetic session (reference SVI surface + mi
 
 ---
 
-## Task allocation
+## Author
 
-| Member | Scope | Deliverables |
-|---|---|---|
-| **Rajhi Yanis** | Data & connectivity layer (steps 1–5) | `connectivity/` (adapter pattern, `SyntheticAdapter`, `ReplayAdapter`), `universe/contracts.py` (instrument master, canonical keys), `collectors/`, `snapshots/builder.py`, `storage/store.py`, `configs/universe.yaml`, `docs/environment.md` |
-| **Salmon Pierre** | Mathematical core (steps 6, 8, 10) | `forwards/engine.py` (parity, liquidity weighting, MAD, confidence), `iv/solver.py` (bracketed Brent, no-arb bounds, diagnostics), `pricing/european.py` and `pricing/american.py` (BS + CRR, unit conventions), `configs/pricing.yaml`, tests `test_pricing.py`, `test_iv_solver.py`, `test_forwards.py` |
-| **Meret Enzo** | Surface & risk (steps 9, 11, 12) | `surfaces/calibration.py` (SVI in total variance, PCHIP fallback, calendar diagnostics), `risk/aggregation.py` (line/aggregate Greeks, monetization), `risk/scenarios.py` (versioned grid, full repricing, worst case), `configs/scenarios.yaml`, tests `test_surface_and_scenarios.py` |
-| **Gilhodes Nicolas** | QC, orchestration & production (steps 7, 13–16) | `qc/quote_filter.py` and `qc/checks.py` (reason codes, pass/warn/fail framework), `orchestration/jobs.py` (`run_day` pipeline, lineage manifests), replay/backfill and parity test `test_pipeline_replay.py`, `scripts/run_demo.py`, `configs/qc.yaml`, `docs/runbooks.md`, `docs/schemas.md`, `README.md` |
-
-Final integration, cross code review, and validation of the test suite were carried out jointly by all four members.
+Designed and implemented by Yanis Rajhi.
